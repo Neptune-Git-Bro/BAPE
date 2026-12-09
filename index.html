@@ -76,7 +76,7 @@
     .road-card .number{font-family:"Barlow Condensed";font-size:48px;color:#6e541d;line-height:1}
     .road-card h3{font-size:25px;margin:16px 0 10px}
     .road-card p{color:var(--muted);font-size:12px;line-height:1.8}
-    .road-card .status{display:inline-block;margin-top:18px;color:var(--gold);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--line);padding:6px 9px}
+    .road-card .status{display:inline-block;margin-top:18px;color:var(--gold);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--line);padding:6px 9px}\n    .road-card .status.completed{color:#8fd5a5;border-color:#8fd5a555}\n    .road-card .status.current{color:var(--gold2);border-color:var(--gold)}
     .community{padding:0 0 100px}
     .community-box{position:relative;overflow:hidden;text-align:center;padding:65px 25px;background:linear-gradient(120deg,#211807,#11100b 60%,#251a08);border:1px solid #d8a52d55;border-radius:10px}
     .community-box:after{content:"BAPE";position:absolute;font-family:"Barlow Condensed";font-size:230px;font-weight:900;color:#fff;opacity:.025;right:-15px;bottom:-70px;pointer-events:none}
@@ -179,11 +179,14 @@
 
     <section id="roadmap">
       <div class="wrap">
-        <div class="section-head reveal"><div class="eyebrow">What comes next</div><h2>THE <span>ROADMAP.</span></h2><p>These are the areas we are working towards. We will update this page when milestones are confirmed.</p></div>
+        <div class="section-head reveal"><div class="eyebrow">Our progress</div><h2>THE <span>ROADMAP.</span></h2><p>A transparent look at what is finished, what we are working on now and what comes next. We will update each stage as work is completed.</p></div>
         <div class="roadmap">
-          <article class="road-card reveal"><div class="number">01</div><h3>Token foundation</h3><p>Finalize token details, complete development and prepare deployment with verifiable project information.</p><span class="status">Planned milestone</span></article>
-          <article class="road-card reveal"><div class="number">02</div><h3>Community growth</h3><p>Build the community, expand social channels, share regular updates and welcome contributors.</p><span class="status">Planned milestone</span></article>
-          <article class="road-card reveal"><div class="number">03</div><h3>DEX & liquidity</h3><p>Prepare decentralized exchange and liquidity arrangements, with official details shared before launch.</p><span class="status">Planned milestone</span></article>
+          <article class="road-card reveal"><div class="number">01</div><h3>Project identity & website</h3><p>BAPE branding, the official website and the project’s main information pages are online.</p><span class="status completed">Completed</span></article>
+          <article class="road-card reveal"><div class="number">02</div><h3>Community building</h3><p>Official Telegram community is connected. Growing the community and sharing consistent project updates are the current focus.</p><span class="status current">Current stage</span></article>
+          <article class="road-card reveal"><div class="number">03</div><h3>Token design & contract</h3><p>Confirm token supply, token details and smart contract requirements before development and deployment.</p><span class="status">Under development</span></article>
+          <article class="road-card reveal"><div class="number">04</div><h3>Security & verification</h3><p>Review the contract, address risks and publish verified contract information before asking the community to interact with it.</p><span class="status">Upcoming</span></article>
+          <article class="road-card reveal"><div class="number">05</div><h3>Launch & liquidity</h3><p>Plan deployment, liquidity and any decentralized exchange listing only after the launch details are confirmed.</p><span class="status">Upcoming</span></article>
+          <article class="road-card reveal"><div class="number">06</div><h3>Wallet tools & utilities</h3><p>Explore safe wallet connection for viewing public token information, plus staking, rewards or airdrop features only when supported by real, reviewed smart contracts.</p><span class="status">Future development</span></article>
         </div>
       </div>
     </section>
@@ -198,7 +201,7 @@
     </section>
   </main>
 
-  <footer><div class="wrap footer-inner"><div><b>BAPE TOKEN</b> <span>· $BAPE · BEP-20</span></div><p class="disclaimer">Cryptocurrency involves risk. This website is informational and does not constitute financial advice or a promise of returns. Verify all token details and official links independently.</p><span>© <span id="year"></span> BAPE TOKEN</span></div></footer>
+  <footer><div class="wrap footer-inner"><div><b>BAPE TOKEN</b> <span>· $BAPE · BEP-20</span></div><p class="disclaimer">Cryptocurrency involves risk. This website is informational and does not constitute financial advice or a promise of returns. Never share your seed phrase or private key, and never approve wallet prompts you do not understand. Verify all token details and official links independently.</p><span>© <span id="year"></span> BAPE TOKEN</span></div></footer>
 
   <script>
     const menuBtn=document.getElementById('menuBtn');
